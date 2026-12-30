@@ -8,9 +8,9 @@
 
 ## 👋 About
 
-Electronics Engineering Technology student working in digital hardware and verification. I like taking a design from specification to implementation, then finding where it breaks.
+Electronics Engineering Technology student focused on digital hardware and verification. I like taking a design from specification to implementation, then finding where it breaks.
 
-## 🚀 DV Motion: Exposure is Experience
+## 🚀 Exposure is Experience (DV Motion)
 
 **Five hardware domains. One continuous engineering initiative.**
 
@@ -37,7 +37,7 @@ Electronics Engineering Technology student working in digital hardware and verif
 <img src="https://img.shields.io/badge/UVM-0f766e?style=flat-square" alt="UVM"> <img src="https://img.shields.io/badge/SystemVerilog%20Assertions-0f766e?style=flat-square" alt="SystemVerilog Assertions"> <img src="https://img.shields.io/badge/Functional%20Coverage-0f766e?style=flat-square" alt="Functional Coverage"> <img src="https://img.shields.io/badge/Constrained%20Random-0f766e?style=flat-square" alt="Constrained Random"> <img src="https://img.shields.io/badge/Testbench%20Development-0f766e?style=flat-square" alt="Testbench Development"> <img src="https://img.shields.io/badge/Waveform%20Debug-0f766e?style=flat-square" alt="Waveform Debug">
 
 **Architecture and protocols**<br>
-<img src="https://img.shields.io/badge/ARM-183A37?style=flat-square" alt="ARM"> <img src="https://img.shields.io/badge/RISC--V-183A37?style=flat-square" alt="RISC-V"> <img src="https://img.shields.io/badge/Computer%20Architecture-183A37?style=flat-square" alt="Computer Architecture"> <img src="https://img.shields.io/badge/APB-183A37?style=flat-square" alt="APB"> <img src="https://img.shields.io/badge/AHB--Lite-183A37?style=flat-square" alt="AHB-Lite"> <img src="https://img.shields.io/badge/AXI4--Lite-183A37?style=flat-square" alt="AXI4-Lite">
+<img src="https://img.shields.io/badge/ARM-183A37?style=flat-square" alt="ARM"> <img src="https://img.shields.io/badge/RISC--V-183A37?style=flat-square" alt="RISC-V"> <img src="https://img.shields.io/badge/Computer%20Architecture-183A37?style=flat-square" alt="Computer Architecture"> <img src="https://img.shields.io/badge/ASIC-183A37?style=flat-square" alt="ASIC"> <img src="https://img.shields.io/badge/FPGA-183A37?style=flat-square" alt="FPGA"> <img src="https://img.shields.io/badge/APB-183A37?style=flat-square" alt="APB"> <img src="https://img.shields.io/badge/AHB--Lite-183A37?style=flat-square" alt="AHB-Lite"> <img src="https://img.shields.io/badge/AXI4--Lite-183A37?style=flat-square" alt="AXI4-Lite">
 
 **Programming**<br>
 <img src="https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/C-306998?style=flat-square&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/C%2B%2B-306998?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
